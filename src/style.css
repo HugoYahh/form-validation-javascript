@@ -32,6 +32,8 @@ body {
   line-height: 1.5;
   /* 5. Improve text rendering */
   -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
 }
 
 /* 6. Improve media defaults */
@@ -68,3 +70,43 @@ ul{
 #root, #__next {
   isolation: isolate;
 }
+
+html,body{
+    height: 100%;
+    margin: 0;
+}
+
+#content{ 
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+  color: rebeccapurple;
+}
+
+#form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+input{
+  padding: 0.5rem;
+}
+
+.form-item{
+  display: flex;
+  flex-direction: column;
+}
+
+input:invalid {
+  border: 2px solid red;}
+input:valid {
+  border: 2px solid green;}
+.error {
+  color: red;  font-size: 0.8rem;}
